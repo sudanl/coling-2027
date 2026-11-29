@@ -17,7 +17,7 @@ We are soliciting contributions that explore novel ideas and implementations acr
 
 ## Important Dates
 
-Paper submission deadline | November 30, 2026
+Paper submission deadline | ~~November 30, 2026~~ **December 7, 2026**
 Paper reviewing | January 4 – February 3, 2027
 Author - Reviewer rebuttal | February 10 – 15, 2027
 Reviewer - AC discussion | February 15 – 19, 2027
