@@ -7,6 +7,8 @@ sidebar:
     nav: "venue"
 toc: True
 toc_sticky: True
+sitemap: false
+robots: noindex
 ---
 
 More details will be announced soon.
