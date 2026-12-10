@@ -27,8 +27,8 @@ program:
     children:
       - title: "Tutorials"
         url: /program/tutorials/
-      # - title: "Workshops"
-      #   url: /program/workshops/
+      - title: "Workshops"
+        url: /program/workshops/
 
 calls:
   - title: "Call for"
