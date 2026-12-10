@@ -1,6 +1,9 @@
 # main links
 #in masthead.html
 main:
+  - title: Program
+    subnav: program
+
   - title: Calls
     subnav: calls
 
@@ -18,6 +21,14 @@ main:
 
   - title: "FAQ"
     url: /faq/
+
+program:
+  - title: "Program"
+    children:
+      - title: "Tutorials"
+        url: /program/tutorials/
+      # - title: "Workshops"
+      #   url: /program/workshops/
 
 calls:
   - title: "Call for"
