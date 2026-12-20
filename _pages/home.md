@@ -25,6 +25,9 @@ The 32nd International Conference on Computational Linguistics (COLING 2027) wil
 .news-table a { color: #d40000; font-weight: bold; }
 </style>
 
+December 20, 2026 | **ARR commitment site is now open!** Commitment closes December 23, 11:59pm AOE. Portal: [OpenReview](https://openreview.net/group?id=coling-iccl.org/COLING/2027/ARR_Commitment)
+{: .news-table}
+
 October 30, 2026 | [Call for System Demonstrations](/calls/system_demonstrations/) is posted.
 {: .news-table}
 
